@@ -12,8 +12,7 @@ risk/
 ├── node_tree.py                 # Clase Node_Tree: nodo del árbol de búsqueda MCTS
 ├── requirements.txt              # Dependencias de Python
 ├── README.md                    # Este resumen general
-├── .gitignore                   # Ficheros ignorados por Git (__pycache__, entornos, etc.)
-├── .vscode/                     # Configuración de editor (VS Code)
+├── .gitignore                   # Ficheros ignorados por Git (__pycache__, .vscode/, entornos, etc.)
 ├── docs/                        # Documentación detallada
 │   ├── arquitectura.md
 │   ├── reglas-del-juego.md
