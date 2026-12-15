@@ -1,0 +1,6 @@
+# Dependencias del proyecto Risk con agente MCTS
+# Python 3.7+ (tkinter se incluye con la instalación estándar de Python;
+# en Linux puede requerir el paquete del sistema: python3-tk)
+
+networkx>=2.5
+matplotlib>=3.3
