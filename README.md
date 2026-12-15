@@ -7,6 +7,10 @@ El mapa del juego se representa como un **grafo** (territorios = nodos, frontera
 usando [NetworkX](https://networkx.org/), y el estado de la partida se visualiza con
 [Matplotlib](https://matplotlib.org/) embebido en ventanas de [Tkinter](https://docs.python.org/es/3/library/tkinter.html).
 
+> **Aviso**: este proyecto nació como un **Trabajo Fin de Grado (TFG) de Universidad**. El código
+> es un ejercicio académico: contendrá fallos y no está diseñado para uso en producción.
+> Se publica tal cual, con fines educativos y de estudio del algoritmo MCTS.
+
 ---
 
 ## Contenido
